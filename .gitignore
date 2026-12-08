@@ -1,0 +1,8 @@
+# Local execution output; commit only reviewed, intentionally selected plans
+results/*
+!results/.gitkeep
+
+# Local environment and editor files
+.env
+.vscode/*
+!.vscode/extensions.json
